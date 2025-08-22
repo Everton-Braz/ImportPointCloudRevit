@@ -1,0 +1,7 @@
+title: Manage PC
+tooltip: Manage imported point clouds in the current project
+author: Point Cloud Tools Team
+min_revit_version: 2020
+max_revit_version: 2025
+
+context: zero-doc

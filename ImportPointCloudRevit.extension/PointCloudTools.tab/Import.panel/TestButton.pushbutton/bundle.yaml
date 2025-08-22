@@ -1,0 +1,7 @@
+title: Test Button
+tooltip: Simple test button
+author: Point Cloud Tools Team
+min_revit_version: 2020
+max_revit_version: 2025
+
+context: zero-doc

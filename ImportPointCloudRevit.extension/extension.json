@@ -1,0 +1,12 @@
+{
+    "name": "ImportPointCloudRevit",
+    "type": "extension",
+    "rocket_mode_compatible": true,
+    "description": "Import point cloud files (.e57, .las, .laz, .xyz, .pts) directly into Revit",
+    "author": "Point Cloud Tools Team",
+    "author_profile": "",
+    "url": "",
+    "website": "",
+    "image": "",
+    "dependencies": []
+}

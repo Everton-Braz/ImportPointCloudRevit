@@ -1,0 +1,7 @@
+title: Import Point Cloud
+tooltip: Import point cloud files (.e57, .las, .laz, .xyz, .pts) directly into Revit
+author: Point Cloud Tools Team
+min_revit_version: 2020
+max_revit_version: 2025
+
+context: zero-doc

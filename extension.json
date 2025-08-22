@@ -1,0 +1,25 @@
+{
+  "name": "Point Cloud Importer",
+  "type": "extension",
+  "rocket_mode_compatible": false,
+  "version": "1.0.0",
+  "pyrevit_version": "4.8",
+  "author": "Point Cloud Tools Team",
+  "author_profile": "",
+  "url": "",
+  "description": "Import point cloud files (.e57, .las, .laz, .xyz, .pts) directly into Revit without requiring ReCap preprocessing",
+  "website": "",
+  "image": "",
+  "dependencies": [
+    {
+      "name": "laspy",
+      "version": ">=2.0.0"
+    }
+  ],
+  "engines": [
+    {
+      "name": "revit",
+      "version": ">=2020"
+    }
+  ]
+}
